@@ -1,0 +1,15 @@
+Required per arm 4361.0
+Events, missing recorded, corrected active, duplicate enrollment 400000 100000 28161 100
+Arm sizes, SRM p [10031  9969] 0.6610918496892098
+                 difference      low     high       SE
+balance_pretest     0.01275 -0.01487  0.04037  0.01409
+balance_remote     -0.00608 -0.01994  0.00778  0.00707
+completion          0.02859  0.01476  0.04242  0.00706
+dropoff            -0.02859 -0.04242 -0.01476  0.00706
+assessment          1.13580  0.76732  1.50427  0.18800
+remote              0.00247 -0.01706  0.02200  0.00997
+campus              0.05466  0.03511  0.07421  0.00997
+CUPED               0.02637  0.01341  0.03934  0.00662
+variance saving 0.12075167499715045
+DID [0.02243369 0.01486167 0.0300057 ]
+Pre slope [-0.00170015 -0.00546054  0.00206024]
